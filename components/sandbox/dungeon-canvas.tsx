@@ -305,6 +305,9 @@ export function DungeonCanvas({ dungeon }: { dungeon: DungeonMap }) {
   }, [dungeon])
 
   const { rooms, enemies, traps, lore } = dungeon.counts
+  const summary = `${rooms} rooms, ${enemies} ${enemies === 1 ? 'enemy' : 'enemies'}, ${traps} ${
+    traps === 1 ? 'trap' : 'traps'
+  }, and ${lore} ${lore === 1 ? 'lore fragment' : 'lore fragments'}`
 
   return (
     <canvas
@@ -312,11 +315,10 @@ export function DungeonCanvas({ dungeon }: { dungeon: DungeonMap }) {
       width={WIDTH}
       height={HEIGHT}
       role="img"
-      aria-label={`Live dungeon preview for seed ${dungeon.seedLabel}: ${rooms} rooms, ${enemies} enemies, ${traps} traps, and ${lore} lore fragments.`}
+      aria-label={`Live dungeon preview for seed ${dungeon.seedLabel}: ${summary}.`}
       className="block h-auto w-full [image-rendering:pixelated]"
     >
-      Live dungeon preview for seed {dungeon.seedLabel}: {rooms} rooms, {enemies} enemies,{' '}
-      {traps} traps, and {lore} lore fragments.
+      Live dungeon preview for seed {dungeon.seedLabel}: {summary}.
     </canvas>
   )
 }

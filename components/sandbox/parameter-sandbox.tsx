@@ -159,7 +159,7 @@ export function ParameterSandbox() {
                 <span className="size-2 bg-border" />
               </span>
               <p className="truncate font-pixel text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-                Dungeon rules <span className="text-border">/</span> Run config
+                Dungeon rules <span className="hidden text-border sm:inline">/ Run config</span>
               </p>
             </div>
             <p className="shrink-0 font-pixel text-[10px] uppercase tracking-[0.12em] text-primary">

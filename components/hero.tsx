@@ -61,7 +61,7 @@ export function Hero() {
               <CornerBrackets />
               <div className="scanlines scanlines-soft relative aspect-[4/3] overflow-hidden border border-border/80 bg-obsidian">
                 <Image
-                  src="/images/devoid-key-art.png"
+                  src="/images/devoid-key-art.webp"
                   alt="Pixel-art key art of a lone hooded adventurer carrying a lantern down torchlit stairs into ancient obsidian ruins."
                   fill
                   priority

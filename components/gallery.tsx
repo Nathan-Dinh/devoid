@@ -72,7 +72,7 @@ export function Gallery() {
 
                   <div className="flex items-center justify-between gap-3 border-t border-border px-4 py-3">
                     <h3 className="text-sm font-medium text-foreground">
-                      {slot.kind} {slot.id}
+                      {`${slot.kind} ${slot.id}`}
                     </h3>
                     <span className="font-pixel text-[10px] uppercase tracking-[0.1em] text-muted-foreground">
                       {slot.kind === 'Teaser' ? 'Video frame' : 'Still frame'}

@@ -40,8 +40,8 @@ export function DevLog() {
           description="The Devoid dungeon generator is built in C# as a set of composable modules, with unit test suites standing guard over the rules that drive them."
         />
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="relative border border-border bg-card p-6 sm:p-8">
+        <div className="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-[1.05fr_0.95fr]">
+          <div className="relative min-w-0 border border-border bg-card p-6 sm:p-8">
             <CornerBrackets className="text-primary/35" />
             <div className="flex items-center justify-between gap-4">
               <p className="font-pixel text-[10px] font-bold uppercase tracking-[0.16em] text-primary">
@@ -101,7 +101,7 @@ export function DevLog() {
             </div>
           </div>
 
-          <div className="relative flex flex-col border border-border bg-card">
+          <div className="relative flex min-w-0 flex-col border border-border bg-card">
             <CornerBrackets className="text-primary/35" />
             <div className="flex items-center justify-between gap-3 border-b border-border bg-secondary/40 px-4 py-3">
               <div className="flex items-center gap-2.5">
@@ -119,7 +119,7 @@ export function DevLog() {
               </span>
             </div>
 
-            <div className="flex-1 overflow-x-auto p-5 sm:p-7">
+            <div className="min-w-0 flex-1 overflow-x-auto p-5 sm:p-7">
               <pre
                 aria-label="Illustrative C# architecture sketch"
                 className="font-mono text-xs leading-6 text-bone/90 sm:text-[13px]"
@@ -137,7 +137,7 @@ export function DevLog() {
                   </span>
                   <span className="text-primary">{'public interface'}</span>
                   {
-                    ' IGenerationModule\n{\n    void Apply(DungeonDraft draft, DungeonRules rules);\n}'
+                    ' IGenerationModule\n{\n    void Apply(\n        DungeonDraft draft,\n        DungeonRules rules);\n}'
                   }
                 </code>
               </pre>
